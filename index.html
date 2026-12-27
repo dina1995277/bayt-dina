@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>تحدي الأبطال</title>
+<meta name="theme-color" content="#f7f3ec">
+<meta name="app-version" content="v121">
+<meta name="description" content="تحدي الأبطال: ١٨ لعبة صغيرة، مواقيت الصلاة، أذكار وأدعية، وتحدي قراءة">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png?v=121">
+<link rel="icon" href="icon-192.png?v=121">
+<link rel="stylesheet" href="style.css?v=121">
+<script>try{var t=localStorage.getItem('bayt-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+<div id="boot-splash" aria-hidden="true">
+  <svg viewBox="0 0 200 170" xmlns="http://www.w3.org/2000/svg">
+    <path d="M58 40 h84 v26 a42 42 0 0 1 -84 0z" fill="#e0b45c"/>
+    <path d="M58 46 h84 v14 h-84z" fill="#e6c67f"/>
+    <path d="M58 46 a26 20 0 0 0 0 40 v-40z" fill="none" stroke="#c9a14a" stroke-width="7"/>
+    <path d="M142 46 a26 20 0 0 1 0 40 v-40z" fill="none" stroke="#c9a14a" stroke-width="7"/>
+    <rect x="92" y="106" width="16" height="22" fill="#c9a14a"/>
+    <rect x="74" y="126" width="52" height="12" rx="5" fill="#c9a14a"/>
+    <rect x="64" y="138" width="72" height="12" rx="6" fill="#b8944f"/>
+    <path d="M100 54 l6 12 l13 2 l-10 9 l3 13 l-12 -7 l-12 7 l3 -13 l-10 -9 l13 -2z" fill="#fff8e8" opacity=".92"/>
+  </svg>
+  <span>تحدي الأبطال</span>
+</div>
+<div class="app" id="app">
+
+  <!-- ===== INTRO ===== -->
+  <section class="screen" id="s-intro">
+    <div class="story-card intro-card">
+      <div class="intro-house" id="intro-house"></div>
+      <h1 class="intro-title">تحدي الأبطال</h1>
+      <p class="lead center">١٨ لعبة صغيرة، <b>مواقيت الصلاة والأذكار</b>، ونجوم تكسبها من كل لعبة.</p>
+      <div class="intro-games" id="intro-games"></div>
+      <button class="btn primary" id="btn-intro-go">يلا نلعب</button>
+    </div>
+  </section>
+
+  <!-- ===== HOME ===== -->
+  <section class="screen on" id="s-home">
+    <div class="home-top">
+      <div class="home-top-row"><button class="theme-pill" id="btn-theme" aria-label="الوضع الليلي">🌙 الوضع الليلي</button></div>
+      <button class="btn primary" id="btn-daily-home">التسجيل اليومي</button>
+      <p class="fine" id="daily-done-note" hidden>سجلت النهاردة ✓ · تعال بكرة</p>
+    </div>
+    <div class="home-art" id="home-art"></div>
+    <div id="dhikr-home"></div>
+    <div id="prayer-home"></div>
+    <div id="invite-home"></div>
+    <div class="home-actions">
+      <button class="btn ghost" id="btn-games-home">ألعاب</button>
+      <button class="btn ghost" id="btn-cash-home">المحفظة</button>
+    </div>
+    <div class="ad-strip"><button class="btn ghost small" data-ad="s-home">شاهد إعلان +٣ نجوم</button></div>
+    <p class="fine"><span id="app-ver">نسخة</span> · <a href="#" id="btn-force-update">تحديث</a></p>
+  </section>
+
+  <!-- ===== ROOM ===== -->
+  <section class="screen" id="s-room">
+    <header class="bar">
+      <button class="icon-btn" id="btn-home" aria-label="الرئيسية">→</button>
+      <div class="bar-title" id="room-name">الصالة</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <div class="scene-wrap">
+      <div class="scene" id="scene"></div>
+    </div>
+    <p class="hint" id="room-hint"></p>
+    <div class="elements" id="elements"></div>
+    <div class="row-actions" id="room-actions"></div>
+  </section>
+
+  <!-- ===== CHOICE ===== -->
+  <section class="screen" id="s-choice">
+    <header class="bar">
+      <button class="icon-btn" id="btn-choice-back" aria-label="رجوع">→</button>
+      <div class="bar-title" id="choice-title">اختر</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <p class="hint" id="choice-hint"></p>
+    <div class="options" id="options"></div>
+  </section>
+
+  <!-- ===== COOKING ===== -->
+  <section class="screen" id="s-cook">
+    <header class="bar">
+      <button class="icon-btn" id="btn-cook-back" aria-label="رجوع">→</button>
+      <div class="bar-title" id="cook-title">المطبخ</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <div id="cook-body"></div>
+  </section>
+
+  <!-- ===== TASK ===== -->
+  <section class="screen" id="s-task">
+    <header class="bar">
+      <div class="bar-title">مهمة صغيرة</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <p class="lead center" id="task-title">لمّي ٣ حاجات من الأرض</p>
+    <div class="task-zone" id="task-zone"></div>
+    <p class="task-count" id="task-count">٠ / ٣</p>
+    <div class="reward" id="reward-card" hidden>
+      <div class="reward-amount" id="reward-amount">+٢٠٠</div>
+      <div class="reward-label">كسبتهم من المهمة</div>
+      <button class="btn primary" id="btn-reward">تمام</button>
+    </div>
+  </section>
+
+  <!-- ===== STORY ===== -->
+  <section class="screen" id="s-story">
+    <div class="story-card">
+      <div class="story-kicker" id="story-kicker">الحكاية</div>
+      <h2 id="story-title">البيت القديم</h2>
+      <div class="story-lines" id="story-lines"></div>
+      <button class="btn primary" id="btn-story-next">تمام</button>
+    </div>
+  </section>
+
+  <!-- ===== ROOMS ===== -->
+  <section class="screen" id="s-rooms">
+    <header class="bar">
+      <button class="icon-btn" id="btn-rooms-back" aria-label="رجوع">→</button>
+      <div class="bar-title">الغرف</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <div class="rooms-list" id="rooms-list"></div>
+  </section>
+
+  <!-- ===== AD ===== -->
+  <section class="screen" id="s-ad">
+    <div class="ad-box">
+      <div class="ad-label">إعلان تجريبي</div>
+      <div class="ad-timer" id="ad-timer">٥</div>
+      <p class="ad-note">الإعلان الحقيقي مكانه هنا بعدين. دلوقتي ٥ ثواني وتاخد النجوم.</p>
+      <button class="btn primary" id="btn-ad-claim" disabled>استنى…</button>
+    </div>
+  </section>
+
+  <!-- ===== CASH ===== -->
+  <section class="screen" id="s-cash">
+    <header class="bar">
+      <button class="icon-btn" id="btn-cash-back" aria-label="رجوع">→</button>
+      <div class="bar-title">المحفظة</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <div class="cash-card">
+      <div class="cash-label">رصيد المحفظة</div>
+      <div class="cash-amount" id="cash-balance">٠</div>
+      <p class="hint" id="cash-note">السحب يبدأ من ١ دولار.</p>
+      <div class="convert-card">
+        <div class="convert-line"><b>5000 نجمة = 1 دولار</b></div>
+        <p class="fine">حوّل نجومك لفلوس في المحفظة، وبعدها اسحب من ١ دولار.</p>
+        <button class="btn ghost small" id="btn-convert" disabled>محتاج ٥٠٠٠ نجمة</button>
+      </div>
+      <button class="btn primary" id="btn-withdraw" disabled>لسه مش كفاية</button>
+      <p class="fine">الفلوس بالدولار والسنات. السحب بيسحب الدولارات الكاملة ويسيب السنات.</p>
+    </div>
+    <div class="ad-strip"><button class="btn ghost small" data-ad="s-cash">شاهد إعلان +٣ نجوم</button></div>
+    <div class="cash-history-wrap">
+      <div class="divider">طلبات السحب</div>
+      <div id="cash-history"></div>
+    </div>
+    <p class="fine">الطلب بيوصل لصفحة الإدارة، والتحويل بيتم على الطريقة اللي تختارها.</p>
+  </section>
+
+  <!-- ===== GAMES LIST ===== -->
+  <section class="screen" id="s-games">
+    <header class="bar">
+      <button class="icon-btn" id="btn-games-back" aria-label="رجوع">→</button>
+      <div class="bar-title">ألعاب</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <p class="hint">فتح أي لعبة بـ٢٠ نجمة — والإعلان بيديك ٣ نجوم في أي وقت.</p>
+    <div class="ad-strip"><button class="btn ghost small" data-ad="s-games">شاهد إعلان +٣ نجوم</button></div>
+    <div class="games-list" id="games-list"></div>
+  </section>
+
+  <!-- ===== GAME ===== -->
+  <section class="screen" id="s-game">
+    <header class="bar">
+      <button class="icon-btn" id="btn-game-back" aria-label="رجوع">→</button>
+      <div class="bar-title" id="game-title">لعبة</div>
+      <div class="wallet">
+        <div class="chip"><span class="coin" aria-hidden="true"></span><span data-money>٠</span></div>
+        <div class="chip"><span class="star" aria-hidden="true">★</span><span data-stars>٠</span></div>
+      </div>
+    </header>
+    <div class="ad-strip"><button class="btn ghost small" data-ad="s-game">شاهد إعلان +٣ نجوم</button></div>
+    <div class="lvl-bar" id="lvl-bar" hidden></div>
+    <div id="game-body"></div>
+  </section>
+
+  <!-- ===== DAILY ===== -->
+  <section class="screen" id="s-daily">
+    <div class="story-card">
+      <div class="story-kicker">كل يوم</div>
+      <h2>التسجيل اليومي</h2>
+      <p class="lead" id="daily-streak">سلسلة يوم واحد</p>
+      <div class="daily-grid" id="daily-grid"></div>
+      <button class="btn primary" id="btn-daily">خد المكافأة</button>
+      <p class="fine">٣٠ يوم بالتبادل: يوم نجوم ويوم سنت. لو غبت يوم، السلسلة ترجع من الأول.</p>
+    </div>
+  </section>
+
+  <!-- ===== END ===== -->
+  <section class="screen" id="s-end">
+    <div class="story-card">
+      <div class="story-kicker">الآخر</div>
+      <h2>خلصت الحكاية</h2>
+      <p class="lead" id="end-summary">٥ أوض، ٣٠ اختيار، وبيت رجع بيت تاني.</p>
+      <button class="btn primary" id="btn-restart">من الأول</button>
+    </div>
+  </section>
+
+  <!-- ===== MASCOT ===== -->
+  <div class="mascot" id="mascot" hidden>
+    <div class="bubble" id="mascot-bubble" hidden>
+      <span id="mascot-text"></span>
+      <button class="bubble-x" id="mascot-close" aria-label="قفل">×</button>
+    </div>
+    <button class="mascot-btn" id="mascot-btn" aria-label="بندق — اسألني">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="32" cy="58" rx="16" ry="4" fill="#000" opacity=".08"/>
+        <path d="M20 34 q-6 -20 12 -20 q18 0 12 20 q-2 12 -12 12 q-10 0 -12 -12z" fill="#c9a97e"/>
+        <ellipse cx="32" cy="40" rx="10" ry="9" fill="#f0e0c8"/>
+        <circle cx="26" cy="28" r="2.6" fill="#3c3a35"/><circle cx="38" cy="28" r="2.6" fill="#3c3a35"/>
+        <path d="M27 37 q5 4 10 0" stroke="#3c3a35" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <circle cx="21" cy="33" r="3" fill="#e0b0a0" opacity=".7"/><circle cx="43" cy="33" r="3" fill="#e0b0a0" opacity=".7"/>
+        <path d="M32 14 q4 -8 10 -6 q-4 6 -10 6z" fill="#7e9478"/>
+        <path d="M32 14 q-4 -8 -10 -6 q4 6 10 6z" fill="#9fb59c"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ===== FAQ ===== -->
+  <div class="faq-sheet" id="faq-sheet" hidden>
+    <div class="faq-card">
+      <div class="faq-head">اسأل بندق</div>
+      <div class="faq-list" id="faq-list"></div>
+      <button class="btn ghost small" id="faq-close">تمام</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="art.js?v=121"></script>
+<script src="prayer.js?v=121"></script>
+  <script src="games.js?v=121"></script>
+<script src="game.js?v=121"></script>
+<script src="config.js?v=121"></script>
+<script src="invite.js?v=121"></script>
+  <script src="withdraw.js?v=121"></script>
+  <!-- ===== RATE ===== -->
+  <div class="rate-overlay" id="rate-overlay" hidden>
+    <div class="rate-card">
+      <div class="rate-stars">★★★★★</div>
+      <h2 class="rate-title">عجبك «تحدي الأبطال»؟</h2>
+      <p class="lead center">لو اللعبة عجبتك، قيّمها على المتجر — التقييم بيساعد ناس تانية تلاقيها.</p>
+      <button class="btn primary" id="btn-rate-go">أقيّمها على المتجر</button>
+      <button class="btn ghost small" id="btn-rate-done">قيّمتها ✓</button>
+      <button class="btn ghost small" id="btn-rate-later">بعدين</button>
+    </div>
+  </div>
+
+</body>
+</html>
