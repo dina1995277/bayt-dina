@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dina1995277.github.io/bayt-dina/sitemap.xml
