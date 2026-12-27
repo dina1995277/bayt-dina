@@ -1,0 +1,31 @@
+{
+  "name": "تحدي الأبطال",
+  "short_name": "تحدي الأبطال",
+  "description": "١٨ لعبة صغيرة، مواقيت الصلاة، أذكار وأدعية، وتحدي قراءة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f3ec",
+  "theme_color": "#f7f3ec",
+  "icons": [
+    {
+      "src": "icon-192.png?v=121",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png?v=121",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable.png?v=121",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
