@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /admin.html
 
 Sitemap: https://dina1995277.github.io/bayt-dina/sitemap.xml
