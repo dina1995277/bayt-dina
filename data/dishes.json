@@ -1,0 +1,169 @@
+{
+ "version": 2,
+ "ingredients": [
+  {
+   "id": "tomato",
+   "name": "طماطم",
+   "color": "#d97b6c"
+  },
+  {
+   "id": "egg",
+   "name": "بيض",
+   "color": "#f2e6cf"
+  },
+  {
+   "id": "onion",
+   "name": "بصل",
+   "color": "#e3d6c0"
+  },
+  {
+   "id": "pasta",
+   "name": "مكرونة",
+   "color": "#e8c979"
+  },
+  {
+   "id": "lentils",
+   "name": "عدس",
+   "color": "#c98d5e"
+  },
+  {
+   "id": "lemon",
+   "name": "ليمون",
+   "color": "#e6d36b"
+  },
+  {
+   "id": "flour",
+   "name": "دقيق",
+   "color": "#f0e8d8"
+  },
+  {
+   "id": "sugar",
+   "name": "سكر",
+   "color": "#f6f1e6"
+  },
+  {
+   "id": "banana",
+   "name": "موز",
+   "color": "#e8d07a"
+  },
+  {
+   "id": "apple",
+   "name": "تفاح",
+   "color": "#cf7f74"
+  }
+ ],
+ "dishes": [
+  {
+   "id": "omelette",
+   "name": "عجة بالطماطم",
+   "value": 70,
+   "color": "#e0a86a",
+   "needs": [
+    "tomato",
+    "egg",
+    "onion"
+   ],
+   "steps": [
+    "اغسل وقطّع الطماطم والبصل",
+    "اكسر البيض وحطه على النار",
+    "زيّن وقدّم"
+   ]
+  },
+  {
+   "id": "pasta",
+   "name": "مكرونة بالصلصة",
+   "value": 85,
+   "color": "#d9825f",
+   "needs": [
+    "pasta",
+    "tomato",
+    "onion"
+   ],
+   "steps": [
+    "اسلق المكرونة",
+    "اعمل الصلصة بالطماطم والبصل",
+    "اخلط وقدّم"
+   ]
+  },
+  {
+   "id": "lentils",
+   "name": "شوربة عدس",
+   "value": 75,
+   "color": "#c98d5e",
+   "needs": [
+    "lentils",
+    "onion",
+    "lemon"
+   ],
+   "steps": [
+    "اغسل العدس",
+    "اسلقه مع البصل",
+    "اعصر ليمون وقدّم"
+   ]
+  },
+  {
+   "id": "cake",
+   "name": "كيك بسيط",
+   "value": 95,
+   "color": "#e6c79a",
+   "needs": [
+    "flour",
+    "egg",
+    "sugar"
+   ],
+   "steps": [
+    "اخلط الدقيق والسكر",
+    "ضيف البيض واقلب",
+    "دخّله الفرن واستنى"
+   ]
+  },
+  {
+   "id": "fruit",
+   "name": "طبق فواكه",
+   "value": 65,
+   "color": "#e0b46a",
+   "needs": [
+    "banana",
+    "apple",
+    "lemon"
+   ],
+   "steps": [
+    "اغسل الفواكه",
+    "قطّعها حتت صغيرة",
+    "رشّ ليمون وقدّم"
+   ]
+  },
+  {
+   "id": "stew",
+   "name": "طاجن فراخ",
+   "value": 190,
+   "color": "#cf9a6a",
+   "needs": [
+    "onion",
+    "tomato",
+    "lemon"
+   ],
+   "steps": [
+    "قطّع البصل والطماطم",
+    "حط كل حاجة في الطاجن",
+    "دخّله الفرن واستنى"
+   ]
+  },
+  {
+   "id": "sweet",
+   "name": "حلويات بالسكر",
+   "value": 220,
+   "color": "#e8c98a",
+   "needs": [
+    "flour",
+    "sugar",
+    "egg"
+   ],
+   "steps": [
+    "اخلط الدقيق والسكر",
+    "شكّلها وضيف البيض",
+    "دخّلها الفرن وزيّن"
+   ]
+  }
+ ]
+}
