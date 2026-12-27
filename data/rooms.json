@@ -1,0 +1,6021 @@
+{
+ "version": 3,
+ "moneyStart": 0,
+ "taskReward": 5,
+ "extraTaskReward": 3,
+ "weeklyDays": 7,
+ "albumRewardStars": 5,
+ "daily": [
+  {
+   "day": 1,
+   "stars": 2
+  },
+  {
+   "day": 2,
+   "money": 1
+  },
+  {
+   "day": 3,
+   "stars": 2
+  },
+  {
+   "day": 4,
+   "money": 1
+  },
+  {
+   "day": 5,
+   "stars": 2
+  },
+  {
+   "day": 6,
+   "money": 1
+  },
+  {
+   "day": 7,
+   "stars": 2
+  },
+  {
+   "day": 8,
+   "money": 1
+  },
+  {
+   "day": 9,
+   "stars": 2
+  },
+  {
+   "day": 10,
+   "money": 1
+  },
+  {
+   "day": 11,
+   "stars": 2
+  },
+  {
+   "day": 12,
+   "money": 1
+  },
+  {
+   "day": 13,
+   "stars": 2
+  },
+  {
+   "day": 14,
+   "money": 1
+  },
+  {
+   "day": 15,
+   "stars": 2
+  },
+  {
+   "day": 16,
+   "money": 1
+  },
+  {
+   "day": 17,
+   "stars": 2
+  },
+  {
+   "day": 18,
+   "money": 1
+  },
+  {
+   "day": 19,
+   "stars": 2
+  },
+  {
+   "day": 20,
+   "money": 1
+  },
+  {
+   "day": 21,
+   "stars": 2
+  },
+  {
+   "day": 22,
+   "money": 1
+  },
+  {
+   "day": 23,
+   "stars": 2
+  },
+  {
+   "day": 24,
+   "money": 1
+  },
+  {
+   "day": 25,
+   "stars": 2
+  },
+  {
+   "day": 26,
+   "money": 1
+  },
+  {
+   "day": 27,
+   "stars": 2
+  },
+  {
+   "day": 28,
+   "money": 1
+  },
+  {
+   "day": 29,
+   "stars": 2
+  },
+  {
+   "day": 30,
+   "money": 1
+  }
+ ],
+ "album": [
+  {
+   "id": "key",
+   "name": "مفتاح البيت",
+   "icon": "key",
+   "color": "#c9a86a",
+   "from": "living"
+  },
+  {
+   "id": "vase",
+   "name": "فازة قديمة",
+   "icon": "vase",
+   "color": "#cfdae2",
+   "from": "bedroom"
+  },
+  {
+   "id": "pan",
+   "name": "طاسة المطبخ",
+   "icon": "pan",
+   "color": "#8d9694",
+   "from": "kitchen"
+  },
+  {
+   "id": "toy",
+   "name": "لعبة خشب",
+   "icon": "toy",
+   "color": "#e6cdc9",
+   "from": "kids"
+  },
+  {
+   "id": "mirror",
+   "name": "مراية صغيرة",
+   "icon": "mirror",
+   "color": "#cfdae2",
+   "from": "bath"
+  },
+  {
+   "id": "plate1",
+   "name": "طبق عجة",
+   "icon": "plate",
+   "color": "#e0a86a",
+   "from": "omelette"
+  },
+  {
+   "id": "plate2",
+   "name": "طبق مكرونة",
+   "icon": "plate",
+   "color": "#d9825f",
+   "from": "pasta"
+  },
+  {
+   "id": "plate3",
+   "name": "طبق شوربة",
+   "icon": "plate",
+   "color": "#c98d5e",
+   "from": "lentils"
+  },
+  {
+   "id": "plate4",
+   "name": "طبق كيك",
+   "icon": "plate",
+   "color": "#e6c79a",
+   "from": "cake"
+  },
+  {
+   "id": "plate5",
+   "name": "طبق فواكه",
+   "icon": "plate",
+   "color": "#e0b46a",
+   "from": "fruit"
+  }
+ ],
+ "rooms": [
+  {
+   "id": "living",
+   "name": "الصالة",
+   "hint": "الأساسيات الأول: الشباك والحيطة والأرضية، وبعدها العفش.",
+   "unlock": {
+    "type": "free"
+   },
+   "elements": [
+    {
+     "key": "window",
+     "label": "الشباك",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "شباك مكسور",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "شباك أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "شباك خشب",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "wood",
+        "color": "#b07b4a",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "شباك أربع ضلف",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "grid",
+        "color": "#f2efe8",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "شباك بقوس",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "arch",
+        "color": "#f4efe6",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "شباك أسود",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "dark",
+        "color": "#3f4744",
+        "accent": "#cfe0ea"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "شباك سحاب",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "sliding",
+        "color": "#8d9694",
+        "accent": "#d3e4ee"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "شباك طويل أخضر",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "tall",
+        "color": "#4e6b58",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "شباك صغير",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "small",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      }
+     ]
+    },
+    {
+     "key": "wall",
+     "label": "الحيطة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "حيطة مقشّرة ومتسخة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "بيج فاتح",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f6efe2",
+        "accent": "#e8dcc7"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "أخضر بخطوط",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#cfe2c9",
+        "accent": "#a9c49f"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "أزرق بنص أبيض",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "wainscot",
+        "color": "#a9c6d6",
+        "accent": "#f6f9fa"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "وردي بنقط",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "dots",
+        "color": "#f2cfc6",
+        "accent": "#d9a79c"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "ترابي بنص",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "half",
+        "color": "#f0dcc9",
+        "accent": "#c98a6f"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "أبيض بلاط",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ffffff",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "رمادي غامق",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "أصفر بخطوط",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#e6c67f",
+        "accent": "#d4ae5f"
+       }
+      }
+     ]
+    },
+    {
+     "key": "floor",
+     "label": "الأرضية",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "أرضية مشققة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "f1",
+       "name": "باركيه فاتح",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#d2ae82",
+        "accent": "#b8935f"
+       }
+      },
+      {
+       "id": "f2",
+       "name": "باركيه غامق",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "f3",
+       "name": "بلاط أسود وأبيض",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ece9e2",
+        "accent": "#3f4342"
+       }
+      },
+      {
+       "id": "f4",
+       "name": "موكيت أحمر",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#a5524a",
+        "accent": "#8c4038"
+       }
+      },
+      {
+       "id": "f5",
+       "name": "رخام أبيض",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "marble",
+        "color": "#f4f1ea",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "f6",
+       "name": "تيرازو رمادي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "terrazzo",
+        "color": "#cfd6d2",
+        "accent": "#8f9a94"
+       }
+      },
+      {
+       "id": "f7",
+       "name": "خشب مشطوف",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "chevron",
+        "color": "#c08a4a",
+        "accent": "#a4713a"
+       }
+      },
+      {
+       "id": "f8",
+       "name": "موكيت أخضر غامق",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      }
+     ]
+    },
+    {
+     "key": "light",
+     "label": "الكهرباء والإضاءة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سلك كهربا مقطوع",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "l1",
+       "name": "لمبة نحاس",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#c9a86a",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l2",
+       "name": "نجفة سودا",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#3f4744",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l3",
+       "name": "إضاءة حيطة بيضا",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "sconce",
+        "color": "#f2efe8",
+        "accent": "#fff6d8"
+       }
+      },
+      {
+       "id": "l4",
+       "name": "أباجورة أرضية زرقا",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "floorlamp",
+        "color": "#4e7a75",
+        "accent": "#f6ecc8"
+       }
+      },
+      {
+       "id": "l5",
+       "name": "فانوس نحاس أحمر",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "lantern",
+        "color": "#b5744a",
+        "accent": "#f8eec4"
+       }
+      },
+      {
+       "id": "l6",
+       "name": "إضاءة سقف بيضا",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "panel",
+        "color": "#ffffff",
+        "accent": "#fbf6e4"
+       }
+      },
+      {
+       "id": "l7",
+       "name": "لمبة حمرا",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#a5524a",
+        "accent": "#ffe9c9"
+       }
+      },
+      {
+       "id": "l8",
+       "name": "نجفة فضي",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#b9c0c4",
+        "accent": "#f7f2dd"
+       }
+      }
+     ]
+    },
+    {
+     "key": "curtains",
+     "label": "الستاير",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "ستارة مقطوعة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "ستارة كريمي",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#e2d3bb",
+        "accent": "#cdbb9d"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "ستارة شيفون أبيض",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "sheer",
+        "color": "#fbf8f1",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "ستارة زيتي",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#7e9478",
+        "accent": "#63775e"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "ستارة ترابي بقماشة",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "valance",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "ستارة كحلي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "double",
+        "color": "#4a5b73",
+        "accent": "#37455a"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "ستارة قصيرة أصفر",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "cafe",
+        "color": "#d8b46a",
+        "accent": "#b8944f"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "ستارة رمادي غامق",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "ستارة وردي",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#d9a8a2",
+        "accent": "#bf8b85"
+       }
+      }
+     ]
+    },
+    {
+     "key": "decor",
+     "label": "الديكور",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش حاجة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "d1",
+       "name": "سجادة مستديرة ترابي",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#b5674f",
+        "accent": "#9a523e"
+       }
+      },
+      {
+       "id": "d2",
+       "name": "سجادة مستطيلة أخضر",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "rugRect",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "d3",
+       "name": "نبات كبير",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "plant",
+        "color": "#5f8a63",
+        "accent": "#b5744a"
+       }
+      },
+      {
+       "id": "d4",
+       "name": "لوحة أصفر",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "art",
+        "color": "#e0b45c",
+        "accent": "#8b6f4e"
+       }
+      },
+      {
+       "id": "d5",
+       "name": "رف خشب غامق",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "shelf",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "d6",
+       "name": "سلة قش",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "basket",
+        "color": "#d8c49a",
+        "accent": "#bfa87a"
+       }
+      },
+      {
+       "id": "d7",
+       "name": "مراية",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "mirror",
+        "color": "#cfdae2",
+        "accent": "#b98a5e"
+       }
+      },
+      {
+       "id": "d8",
+       "name": "سجادة بنفسجي",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#8c6a86",
+        "accent": "#75576f"
+       }
+      }
+     ]
+    },
+    {
+     "key": "ceiling",
+     "label": "السقف",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سقف متشقق ومتسخ",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "سقف أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f4ee",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "سقف بكورنيش",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#f3ece0",
+        "accent": "#b9a98f"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "سقف بعروق خشب",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f0e2cc",
+        "accent": "#8b5e3c"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "سقف مربعات",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#e6e6e2",
+        "accent": "#b9b9b2"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "سقف أخضر غامق",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "سقف ترابي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "سقف أبيض بعروق سودا",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f7f4ee",
+        "accent": "#3f4744"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "سقف أخضر فاتح",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#dbe5d6",
+        "accent": "#a9bda4"
+       }
+      }
+     ]
+    },
+    {
+     "key": "p1",
+     "label": "الكنبة",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p11",
+       "name": "كنبة رمادي غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "sofa",
+        "color": "#3f4744",
+        "accent": "#6b7472",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p12",
+       "name": "كنبة كرمل فاتح",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "sofa",
+        "color": "#d3bfa6",
+        "accent": "#efe3d0",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p13",
+       "name": "كنبة ترابي",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "sofa",
+        "color": "#b5674f",
+        "accent": "#e8c9bd",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p2",
+     "label": "الطاولة",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p21",
+       "name": "طاولة خشب غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p22",
+       "name": "طاولة بيضا",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#f7f5f0",
+        "accent": "#d8d2c6",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p23",
+       "name": "طاولة زجاج أزرق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#9fc2d6",
+        "accent": "#6f95a8",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p3",
+     "label": "الكرسي",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p31",
+       "name": "كرسي خشب",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#c08a4a",
+        "accent": "#e6dcc9",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p32",
+       "name": "كرسي أبيض",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#f7f5f0",
+        "accent": "#d9d4c9",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p33",
+       "name": "كرسي أخضر غامق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#4e6b58",
+        "accent": "#c7d3bf",
+        "variant": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bedroom",
+   "name": "أوضة النوم",
+   "hint": "الشباك الأول، عشان الأوضة تتنفس. بعدها الحيطة والأرضية.",
+   "unlock": {
+    "type": "after"
+   },
+   "elements": [
+    {
+     "key": "window",
+     "label": "الشباك",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "شباك مكسور",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "شباك خشب",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "wood",
+        "color": "#b07b4a",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "شباك أربع ضلف",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "grid",
+        "color": "#f2efe8",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "شباك بقوس",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "arch",
+        "color": "#f4efe6",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "شباك أسود",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "dark",
+        "color": "#3f4744",
+        "accent": "#cfe0ea"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "شباك سحاب",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "sliding",
+        "color": "#8d9694",
+        "accent": "#d3e4ee"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "شباك طويل أخضر",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "tall",
+        "color": "#4e6b58",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "شباك صغير",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "small",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "شباك أبيض",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      }
+     ]
+    },
+    {
+     "key": "wall",
+     "label": "الحيطة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "حيطة مقشّرة ومتسخة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "أخضر بخطوط",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#cfe2c9",
+        "accent": "#a9c49f"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "أزرق بنص أبيض",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "wainscot",
+        "color": "#a9c6d6",
+        "accent": "#f6f9fa"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "وردي بنقط",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "dots",
+        "color": "#f2cfc6",
+        "accent": "#d9a79c"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "ترابي بنص",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "half",
+        "color": "#f0dcc9",
+        "accent": "#c98a6f"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "أبيض بلاط",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ffffff",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "رمادي غامق",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "أصفر بخطوط",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#e6c67f",
+        "accent": "#d4ae5f"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "بيج فاتح",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f6efe2",
+        "accent": "#e8dcc7"
+       }
+      }
+     ]
+    },
+    {
+     "key": "floor",
+     "label": "الأرضية",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "أرضية مشققة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "f1",
+       "name": "باركيه غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "f2",
+       "name": "بلاط أسود وأبيض",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ece9e2",
+        "accent": "#3f4342"
+       }
+      },
+      {
+       "id": "f3",
+       "name": "موكيت أحمر",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#a5524a",
+        "accent": "#8c4038"
+       }
+      },
+      {
+       "id": "f4",
+       "name": "رخام أبيض",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "marble",
+        "color": "#f4f1ea",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "f5",
+       "name": "تيرازو رمادي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "terrazzo",
+        "color": "#cfd6d2",
+        "accent": "#8f9a94"
+       }
+      },
+      {
+       "id": "f6",
+       "name": "خشب مشطوف",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "chevron",
+        "color": "#c08a4a",
+        "accent": "#a4713a"
+       }
+      },
+      {
+       "id": "f7",
+       "name": "موكيت أخضر غامق",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "f8",
+       "name": "باركيه فاتح",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#d2ae82",
+        "accent": "#b8935f"
+       }
+      }
+     ]
+    },
+    {
+     "key": "light",
+     "label": "الكهرباء والإضاءة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سلك كهربا مقطوع",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "l1",
+       "name": "نجفة سودا",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#3f4744",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l2",
+       "name": "إضاءة حيطة بيضا",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "sconce",
+        "color": "#f2efe8",
+        "accent": "#fff6d8"
+       }
+      },
+      {
+       "id": "l3",
+       "name": "أباجورة أرضية زرقا",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "floorlamp",
+        "color": "#4e7a75",
+        "accent": "#f6ecc8"
+       }
+      },
+      {
+       "id": "l4",
+       "name": "فانوس نحاس أحمر",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "lantern",
+        "color": "#b5744a",
+        "accent": "#f8eec4"
+       }
+      },
+      {
+       "id": "l5",
+       "name": "إضاءة سقف بيضا",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "panel",
+        "color": "#ffffff",
+        "accent": "#fbf6e4"
+       }
+      },
+      {
+       "id": "l6",
+       "name": "لمبة حمرا",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#a5524a",
+        "accent": "#ffe9c9"
+       }
+      },
+      {
+       "id": "l7",
+       "name": "نجفة فضي",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#b9c0c4",
+        "accent": "#f7f2dd"
+       }
+      },
+      {
+       "id": "l8",
+       "name": "لمبة نحاس",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#c9a86a",
+        "accent": "#f7ecc2"
+       }
+      }
+     ]
+    },
+    {
+     "key": "curtains",
+     "label": "الستاير",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "ستارة مقطوعة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "ستارة شيفون أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "sheer",
+        "color": "#fbf8f1",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "ستارة زيتي",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#7e9478",
+        "accent": "#63775e"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "ستارة ترابي بقماشة",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "valance",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "ستارة كحلي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "double",
+        "color": "#4a5b73",
+        "accent": "#37455a"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "ستارة قصيرة أصفر",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "cafe",
+        "color": "#d8b46a",
+        "accent": "#b8944f"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "ستارة رمادي غامق",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "ستارة وردي",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#d9a8a2",
+        "accent": "#bf8b85"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "ستارة كريمي",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#e2d3bb",
+        "accent": "#cdbb9d"
+       }
+      }
+     ]
+    },
+    {
+     "key": "decor",
+     "label": "الديكور",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش حاجة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "d1",
+       "name": "سجادة مستطيلة أخضر",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "rugRect",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "d2",
+       "name": "نبات كبير",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "plant",
+        "color": "#5f8a63",
+        "accent": "#b5744a"
+       }
+      },
+      {
+       "id": "d3",
+       "name": "لوحة أصفر",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "art",
+        "color": "#e0b45c",
+        "accent": "#8b6f4e"
+       }
+      },
+      {
+       "id": "d4",
+       "name": "رف خشب غامق",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "shelf",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "d5",
+       "name": "سلة قش",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "basket",
+        "color": "#d8c49a",
+        "accent": "#bfa87a"
+       }
+      },
+      {
+       "id": "d6",
+       "name": "مراية",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "mirror",
+        "color": "#cfdae2",
+        "accent": "#b98a5e"
+       }
+      },
+      {
+       "id": "d7",
+       "name": "سجادة بنفسجي",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#8c6a86",
+        "accent": "#75576f"
+       }
+      },
+      {
+       "id": "d8",
+       "name": "سجادة مستديرة ترابي",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#b5674f",
+        "accent": "#9a523e"
+       }
+      }
+     ]
+    },
+    {
+     "key": "ceiling",
+     "label": "السقف",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سقف متشقق ومتسخ",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "سقف بكورنيش",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#f3ece0",
+        "accent": "#b9a98f"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "سقف بعروق خشب",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f0e2cc",
+        "accent": "#8b5e3c"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "سقف مربعات",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#e6e6e2",
+        "accent": "#b9b9b2"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "سقف أخضر غامق",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "سقف ترابي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "سقف أبيض بعروق سودا",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f7f4ee",
+        "accent": "#3f4744"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "سقف أخضر فاتح",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#dbe5d6",
+        "accent": "#a9bda4"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "سقف أبيض",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f4ee",
+        "accent": "#e8e2d6"
+       }
+      }
+     ]
+    },
+    {
+     "key": "p1",
+     "label": "السرير",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p11",
+       "name": "سرير أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "bed",
+        "color": "#f7f5f0",
+        "accent": "#d9d2c6",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p12",
+       "name": "سرير خشب غامق",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "bed",
+        "color": "#6b4a2f",
+        "accent": "#d9c3a5",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p13",
+       "name": "سرير أزرق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "bed",
+        "color": "#4a5b73",
+        "accent": "#dbe3ea",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p2",
+     "label": "الدولاب",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p21",
+       "name": "دولاب أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "wardrobe",
+        "color": "#f7f5f0",
+        "accent": "#d9d4c9",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p22",
+       "name": "دولاب خشب غامق",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "wardrobe",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p23",
+       "name": "دولاب رمادي غامق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "wardrobe",
+        "color": "#3f4744",
+        "accent": "#6b7472",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p3",
+     "label": "الكومودينو",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p31",
+       "name": "طاولة خشب غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p32",
+       "name": "طاولة بيضا",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#f7f5f0",
+        "accent": "#d8d2c6",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p33",
+       "name": "طاولة زجاج أزرق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#9fc2d6",
+        "accent": "#6f95a8",
+        "variant": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "المطبخ",
+   "hint": "الفرن القديم باين في النص. صلّحي الأساسيات، وبعدها الفرن والرخام.",
+   "unlock": {
+    "type": "after"
+   },
+   "elements": [
+    {
+     "key": "window",
+     "label": "الشباك",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "شباك مكسور",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "شباك أربع ضلف",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "grid",
+        "color": "#f2efe8",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "شباك بقوس",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "arch",
+        "color": "#f4efe6",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "شباك أسود",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "dark",
+        "color": "#3f4744",
+        "accent": "#cfe0ea"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "شباك سحاب",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "sliding",
+        "color": "#8d9694",
+        "accent": "#d3e4ee"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "شباك طويل أخضر",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "tall",
+        "color": "#4e6b58",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "شباك صغير",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "small",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "شباك أبيض",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "شباك خشب",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "wood",
+        "color": "#b07b4a",
+        "accent": "#dbe9f0"
+       }
+      }
+     ]
+    },
+    {
+     "key": "wall",
+     "label": "الحيطة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "حيطة مقشّرة ومتسخة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "أزرق بنص أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "wainscot",
+        "color": "#a9c6d6",
+        "accent": "#f6f9fa"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "وردي بنقط",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "dots",
+        "color": "#f2cfc6",
+        "accent": "#d9a79c"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "ترابي بنص",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "half",
+        "color": "#f0dcc9",
+        "accent": "#c98a6f"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "أبيض بلاط",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ffffff",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "رمادي غامق",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "أصفر بخطوط",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#e6c67f",
+        "accent": "#d4ae5f"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "بيج فاتح",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f6efe2",
+        "accent": "#e8dcc7"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "أخضر بخطوط",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#cfe2c9",
+        "accent": "#a9c49f"
+       }
+      }
+     ]
+    },
+    {
+     "key": "floor",
+     "label": "الأرضية",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "أرضية مشققة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "f1",
+       "name": "بلاط أسود وأبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ece9e2",
+        "accent": "#3f4342"
+       }
+      },
+      {
+       "id": "f2",
+       "name": "موكيت أحمر",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#a5524a",
+        "accent": "#8c4038"
+       }
+      },
+      {
+       "id": "f3",
+       "name": "رخام أبيض",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "marble",
+        "color": "#f4f1ea",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "f4",
+       "name": "تيرازو رمادي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "terrazzo",
+        "color": "#cfd6d2",
+        "accent": "#8f9a94"
+       }
+      },
+      {
+       "id": "f5",
+       "name": "خشب مشطوف",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "chevron",
+        "color": "#c08a4a",
+        "accent": "#a4713a"
+       }
+      },
+      {
+       "id": "f6",
+       "name": "موكيت أخضر غامق",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "f7",
+       "name": "باركيه فاتح",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#d2ae82",
+        "accent": "#b8935f"
+       }
+      },
+      {
+       "id": "f8",
+       "name": "باركيه غامق",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      }
+     ]
+    },
+    {
+     "key": "light",
+     "label": "الكهرباء والإضاءة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سلك كهربا مقطوع",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "l1",
+       "name": "إضاءة حيطة بيضا",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "sconce",
+        "color": "#f2efe8",
+        "accent": "#fff6d8"
+       }
+      },
+      {
+       "id": "l2",
+       "name": "أباجورة أرضية زرقا",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "floorlamp",
+        "color": "#4e7a75",
+        "accent": "#f6ecc8"
+       }
+      },
+      {
+       "id": "l3",
+       "name": "فانوس نحاس أحمر",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "lantern",
+        "color": "#b5744a",
+        "accent": "#f8eec4"
+       }
+      },
+      {
+       "id": "l4",
+       "name": "إضاءة سقف بيضا",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "panel",
+        "color": "#ffffff",
+        "accent": "#fbf6e4"
+       }
+      },
+      {
+       "id": "l5",
+       "name": "لمبة حمرا",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#a5524a",
+        "accent": "#ffe9c9"
+       }
+      },
+      {
+       "id": "l6",
+       "name": "نجفة فضي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#b9c0c4",
+        "accent": "#f7f2dd"
+       }
+      },
+      {
+       "id": "l7",
+       "name": "لمبة نحاس",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#c9a86a",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l8",
+       "name": "نجفة سودا",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#3f4744",
+        "accent": "#f7ecc2"
+       }
+      }
+     ]
+    },
+    {
+     "key": "curtains",
+     "label": "الستاير",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "ستارة مقطوعة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "ستارة زيتي",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#7e9478",
+        "accent": "#63775e"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "ستارة ترابي بقماشة",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "valance",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "ستارة كحلي",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "double",
+        "color": "#4a5b73",
+        "accent": "#37455a"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "ستارة قصيرة أصفر",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "cafe",
+        "color": "#d8b46a",
+        "accent": "#b8944f"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "ستارة رمادي غامق",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "ستارة وردي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#d9a8a2",
+        "accent": "#bf8b85"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "ستارة كريمي",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#e2d3bb",
+        "accent": "#cdbb9d"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "ستارة شيفون أبيض",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "sheer",
+        "color": "#fbf8f1",
+        "accent": "#e8e2d6"
+       }
+      }
+     ]
+    },
+    {
+     "key": "decor",
+     "label": "الديكور",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش حاجة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "d1",
+       "name": "نبات كبير",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "plant",
+        "color": "#5f8a63",
+        "accent": "#b5744a"
+       }
+      },
+      {
+       "id": "d2",
+       "name": "لوحة أصفر",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "art",
+        "color": "#e0b45c",
+        "accent": "#8b6f4e"
+       }
+      },
+      {
+       "id": "d3",
+       "name": "رف خشب غامق",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "shelf",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "d4",
+       "name": "سلة قش",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "basket",
+        "color": "#d8c49a",
+        "accent": "#bfa87a"
+       }
+      },
+      {
+       "id": "d5",
+       "name": "مراية",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "mirror",
+        "color": "#cfdae2",
+        "accent": "#b98a5e"
+       }
+      },
+      {
+       "id": "d6",
+       "name": "سجادة بنفسجي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#8c6a86",
+        "accent": "#75576f"
+       }
+      },
+      {
+       "id": "d7",
+       "name": "سجادة مستديرة ترابي",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#b5674f",
+        "accent": "#9a523e"
+       }
+      },
+      {
+       "id": "d8",
+       "name": "سجادة مستطيلة أخضر",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "rugRect",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      }
+     ]
+    },
+    {
+     "key": "ceiling",
+     "label": "السقف",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سقف متشقق ومتسخ",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "سقف بعروق خشب",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f0e2cc",
+        "accent": "#8b5e3c"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "سقف مربعات",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#e6e6e2",
+        "accent": "#b9b9b2"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "سقف أخضر غامق",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "سقف ترابي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "سقف أبيض بعروق سودا",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f7f4ee",
+        "accent": "#3f4744"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "سقف أخضر فاتح",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#dbe5d6",
+        "accent": "#a9bda4"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "سقف أبيض",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f4ee",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "سقف بكورنيش",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#f3ece0",
+        "accent": "#b9a98f"
+       }
+      }
+     ]
+    },
+    {
+     "key": "p1",
+     "label": "البوتاجاز",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p11",
+       "name": "بوتاجاز أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "stove",
+        "color": "#f7f5f0",
+        "accent": "#c9ccce",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p12",
+       "name": "بوتاجاز أسود",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "stove",
+        "color": "#3f4744",
+        "accent": "#8d9694",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p13",
+       "name": "بوتاجاز أحمر",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "stove",
+        "color": "#a5524a",
+        "accent": "#d9a79c",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p2",
+     "label": "الرخام والخزائن",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p21",
+       "name": "خزائن بيضا",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "counter",
+        "color": "#f7f5f0",
+        "accent": "#d8d5ce",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p22",
+       "name": "خزائن خشب غامق",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "counter",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p23",
+       "name": "خزائن زيتي",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "counter",
+        "color": "#4e6b58",
+        "accent": "#c7d3bf",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p3",
+     "label": "ترابيزة الأكل",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p31",
+       "name": "طاولة خشب غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p32",
+       "name": "طاولة بيضا",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#f7f5f0",
+        "accent": "#d8d2c6",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p33",
+       "name": "طاولة زجاج أزرق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#9fc2d6",
+        "accent": "#6f95a8",
+        "variant": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kids",
+   "name": "أوضة العيال",
+   "hint": "ألوان أهدى شوية، وحاجات تتحب.",
+   "unlock": {
+    "type": "stars",
+    "price": 30
+   },
+   "elements": [
+    {
+     "key": "window",
+     "label": "الشباك",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "شباك مكسور",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "شباك بقوس",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "arch",
+        "color": "#f4efe6",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "شباك أسود",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "dark",
+        "color": "#3f4744",
+        "accent": "#cfe0ea"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "شباك سحاب",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "sliding",
+        "color": "#8d9694",
+        "accent": "#d3e4ee"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "شباك طويل أخضر",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "tall",
+        "color": "#4e6b58",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "شباك صغير",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "small",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "شباك أبيض",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "شباك خشب",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "wood",
+        "color": "#b07b4a",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "شباك أربع ضلف",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "grid",
+        "color": "#f2efe8",
+        "accent": "#dbe9f0"
+       }
+      }
+     ]
+    },
+    {
+     "key": "wall",
+     "label": "الحيطة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "حيطة مقشّرة ومتسخة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "وردي بنقط",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "dots",
+        "color": "#f2cfc6",
+        "accent": "#d9a79c"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "ترابي بنص",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "half",
+        "color": "#f0dcc9",
+        "accent": "#c98a6f"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "أبيض بلاط",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ffffff",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "رمادي غامق",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "أصفر بخطوط",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#e6c67f",
+        "accent": "#d4ae5f"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "بيج فاتح",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f6efe2",
+        "accent": "#e8dcc7"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "أخضر بخطوط",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#cfe2c9",
+        "accent": "#a9c49f"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "أزرق بنص أبيض",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "wainscot",
+        "color": "#a9c6d6",
+        "accent": "#f6f9fa"
+       }
+      }
+     ]
+    },
+    {
+     "key": "floor",
+     "label": "الأرضية",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "أرضية مشققة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "f1",
+       "name": "موكيت أحمر",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#a5524a",
+        "accent": "#8c4038"
+       }
+      },
+      {
+       "id": "f2",
+       "name": "رخام أبيض",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "marble",
+        "color": "#f4f1ea",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "f3",
+       "name": "تيرازو رمادي",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "terrazzo",
+        "color": "#cfd6d2",
+        "accent": "#8f9a94"
+       }
+      },
+      {
+       "id": "f4",
+       "name": "خشب مشطوف",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "chevron",
+        "color": "#c08a4a",
+        "accent": "#a4713a"
+       }
+      },
+      {
+       "id": "f5",
+       "name": "موكيت أخضر غامق",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "f6",
+       "name": "باركيه فاتح",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#d2ae82",
+        "accent": "#b8935f"
+       }
+      },
+      {
+       "id": "f7",
+       "name": "باركيه غامق",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "f8",
+       "name": "بلاط أسود وأبيض",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ece9e2",
+        "accent": "#3f4342"
+       }
+      }
+     ]
+    },
+    {
+     "key": "light",
+     "label": "الكهرباء والإضاءة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سلك كهربا مقطوع",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "l1",
+       "name": "أباجورة أرضية زرقا",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "floorlamp",
+        "color": "#4e7a75",
+        "accent": "#f6ecc8"
+       }
+      },
+      {
+       "id": "l2",
+       "name": "فانوس نحاس أحمر",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "lantern",
+        "color": "#b5744a",
+        "accent": "#f8eec4"
+       }
+      },
+      {
+       "id": "l3",
+       "name": "إضاءة سقف بيضا",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "panel",
+        "color": "#ffffff",
+        "accent": "#fbf6e4"
+       }
+      },
+      {
+       "id": "l4",
+       "name": "لمبة حمرا",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#a5524a",
+        "accent": "#ffe9c9"
+       }
+      },
+      {
+       "id": "l5",
+       "name": "نجفة فضي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#b9c0c4",
+        "accent": "#f7f2dd"
+       }
+      },
+      {
+       "id": "l6",
+       "name": "لمبة نحاس",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#c9a86a",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l7",
+       "name": "نجفة سودا",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#3f4744",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l8",
+       "name": "إضاءة حيطة بيضا",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "sconce",
+        "color": "#f2efe8",
+        "accent": "#fff6d8"
+       }
+      }
+     ]
+    },
+    {
+     "key": "curtains",
+     "label": "الستاير",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "ستارة مقطوعة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "ستارة ترابي بقماشة",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "valance",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "ستارة كحلي",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "double",
+        "color": "#4a5b73",
+        "accent": "#37455a"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "ستارة قصيرة أصفر",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "cafe",
+        "color": "#d8b46a",
+        "accent": "#b8944f"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "ستارة رمادي غامق",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "ستارة وردي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#d9a8a2",
+        "accent": "#bf8b85"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "ستارة كريمي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#e2d3bb",
+        "accent": "#cdbb9d"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "ستارة شيفون أبيض",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "sheer",
+        "color": "#fbf8f1",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "ستارة زيتي",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#7e9478",
+        "accent": "#63775e"
+       }
+      }
+     ]
+    },
+    {
+     "key": "decor",
+     "label": "الديكور",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش حاجة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "d1",
+       "name": "لوحة أصفر",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "art",
+        "color": "#e0b45c",
+        "accent": "#8b6f4e"
+       }
+      },
+      {
+       "id": "d2",
+       "name": "رف خشب غامق",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "shelf",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "d3",
+       "name": "سلة قش",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "basket",
+        "color": "#d8c49a",
+        "accent": "#bfa87a"
+       }
+      },
+      {
+       "id": "d4",
+       "name": "مراية",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "mirror",
+        "color": "#cfdae2",
+        "accent": "#b98a5e"
+       }
+      },
+      {
+       "id": "d5",
+       "name": "سجادة بنفسجي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#8c6a86",
+        "accent": "#75576f"
+       }
+      },
+      {
+       "id": "d6",
+       "name": "سجادة مستديرة ترابي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#b5674f",
+        "accent": "#9a523e"
+       }
+      },
+      {
+       "id": "d7",
+       "name": "سجادة مستطيلة أخضر",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "rugRect",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "d8",
+       "name": "نبات كبير",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "plant",
+        "color": "#5f8a63",
+        "accent": "#b5744a"
+       }
+      }
+     ]
+    },
+    {
+     "key": "ceiling",
+     "label": "السقف",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سقف متشقق ومتسخ",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "سقف مربعات",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#e6e6e2",
+        "accent": "#b9b9b2"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "سقف أخضر غامق",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "سقف ترابي",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "سقف أبيض بعروق سودا",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f7f4ee",
+        "accent": "#3f4744"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "سقف أخضر فاتح",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#dbe5d6",
+        "accent": "#a9bda4"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "سقف أبيض",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f4ee",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "سقف بكورنيش",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#f3ece0",
+        "accent": "#b9a98f"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "سقف بعروق خشب",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f0e2cc",
+        "accent": "#8b5e3c"
+       }
+      }
+     ]
+    },
+    {
+     "key": "p1",
+     "label": "السرير",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p11",
+       "name": "سرير دورين كحلي",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "bunk",
+        "color": "#4a5b73",
+        "accent": "#dbe3ea",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p12",
+       "name": "سرير دورين وردي",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "bunk",
+        "color": "#d9a8a2",
+        "accent": "#f2e2df",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p13",
+       "name": "سرير دورين خشب",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "bunk",
+        "color": "#c08a4a",
+        "accent": "#e6dcc9",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p2",
+     "label": "المكتب",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p21",
+       "name": "مكتب أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "desk",
+        "color": "#f7f5f0",
+        "accent": "#d9d4c9",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p22",
+       "name": "مكتب خشب غامق",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "desk",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p23",
+       "name": "مكتب أخضر غامق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "desk",
+        "color": "#4e6b58",
+        "accent": "#c7d3bf",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p3",
+     "label": "رف اللعب",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p31",
+       "name": "كرسي خشب",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#c08a4a",
+        "accent": "#e6dcc9",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p32",
+       "name": "كرسي أبيض",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#f7f5f0",
+        "accent": "#d9d4c9",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p33",
+       "name": "كرسي أخضر غامق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#4e6b58",
+        "accent": "#c7d3bf",
+        "variant": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bath",
+   "name": "الحمام",
+   "hint": "آخر مكان، وأصغرهم. بلاط ومراية وإضاءة نضيفة.",
+   "unlock": {
+    "type": "stars",
+    "price": 30
+   },
+   "elements": [
+    {
+     "key": "window",
+     "label": "الشباك",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "شباك مكسور",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "شباك أسود",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "dark",
+        "color": "#3f4744",
+        "accent": "#cfe0ea"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "شباك سحاب",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "sliding",
+        "color": "#8d9694",
+        "accent": "#d3e4ee"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "شباك طويل أخضر",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "tall",
+        "color": "#4e6b58",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "شباك صغير",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "small",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "شباك أبيض",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "شباك خشب",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "wood",
+        "color": "#b07b4a",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "شباك أربع ضلف",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "grid",
+        "color": "#f2efe8",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "شباك بقوس",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "arch",
+        "color": "#f4efe6",
+        "accent": "#d6e6ef"
+       }
+      }
+     ]
+    },
+    {
+     "key": "wall",
+     "label": "الحيطة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "حيطة مقشّرة ومتسخة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "ترابي بنص",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "half",
+        "color": "#f0dcc9",
+        "accent": "#c98a6f"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "أبيض بلاط",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ffffff",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "رمادي غامق",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "أصفر بخطوط",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#e6c67f",
+        "accent": "#d4ae5f"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "بيج فاتح",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f6efe2",
+        "accent": "#e8dcc7"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "أخضر بخطوط",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#cfe2c9",
+        "accent": "#a9c49f"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "أزرق بنص أبيض",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "wainscot",
+        "color": "#a9c6d6",
+        "accent": "#f6f9fa"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "وردي بنقط",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "dots",
+        "color": "#f2cfc6",
+        "accent": "#d9a79c"
+       }
+      }
+     ]
+    },
+    {
+     "key": "floor",
+     "label": "الأرضية",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "أرضية مشققة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "f1",
+       "name": "رخام أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "marble",
+        "color": "#f4f1ea",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "f2",
+       "name": "تيرازو رمادي",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "terrazzo",
+        "color": "#cfd6d2",
+        "accent": "#8f9a94"
+       }
+      },
+      {
+       "id": "f3",
+       "name": "خشب مشطوف",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "chevron",
+        "color": "#c08a4a",
+        "accent": "#a4713a"
+       }
+      },
+      {
+       "id": "f4",
+       "name": "موكيت أخضر غامق",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "f5",
+       "name": "باركيه فاتح",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#d2ae82",
+        "accent": "#b8935f"
+       }
+      },
+      {
+       "id": "f6",
+       "name": "باركيه غامق",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "f7",
+       "name": "بلاط أسود وأبيض",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ece9e2",
+        "accent": "#3f4342"
+       }
+      },
+      {
+       "id": "f8",
+       "name": "موكيت أحمر",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#a5524a",
+        "accent": "#8c4038"
+       }
+      }
+     ]
+    },
+    {
+     "key": "light",
+     "label": "الكهرباء والإضاءة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سلك كهربا مقطوع",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "l1",
+       "name": "فانوس نحاس أحمر",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "lantern",
+        "color": "#b5744a",
+        "accent": "#f8eec4"
+       }
+      },
+      {
+       "id": "l2",
+       "name": "إضاءة سقف بيضا",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "panel",
+        "color": "#ffffff",
+        "accent": "#fbf6e4"
+       }
+      },
+      {
+       "id": "l3",
+       "name": "لمبة حمرا",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#a5524a",
+        "accent": "#ffe9c9"
+       }
+      },
+      {
+       "id": "l4",
+       "name": "نجفة فضي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#b9c0c4",
+        "accent": "#f7f2dd"
+       }
+      },
+      {
+       "id": "l5",
+       "name": "لمبة نحاس",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#c9a86a",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l6",
+       "name": "نجفة سودا",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#3f4744",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l7",
+       "name": "إضاءة حيطة بيضا",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "sconce",
+        "color": "#f2efe8",
+        "accent": "#fff6d8"
+       }
+      },
+      {
+       "id": "l8",
+       "name": "أباجورة أرضية زرقا",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "floorlamp",
+        "color": "#4e7a75",
+        "accent": "#f6ecc8"
+       }
+      }
+     ]
+    },
+    {
+     "key": "curtains",
+     "label": "الستاير",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "ستارة مقطوعة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "ستارة كحلي",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "double",
+        "color": "#4a5b73",
+        "accent": "#37455a"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "ستارة قصيرة أصفر",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "cafe",
+        "color": "#d8b46a",
+        "accent": "#b8944f"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "ستارة رمادي غامق",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "ستارة وردي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#d9a8a2",
+        "accent": "#bf8b85"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "ستارة كريمي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#e2d3bb",
+        "accent": "#cdbb9d"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "ستارة شيفون أبيض",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "sheer",
+        "color": "#fbf8f1",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "ستارة زيتي",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#7e9478",
+        "accent": "#63775e"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "ستارة ترابي بقماشة",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "valance",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      }
+     ]
+    },
+    {
+     "key": "decor",
+     "label": "الديكور",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش حاجة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "d1",
+       "name": "رف خشب غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "shelf",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "d2",
+       "name": "سلة قش",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "basket",
+        "color": "#d8c49a",
+        "accent": "#bfa87a"
+       }
+      },
+      {
+       "id": "d3",
+       "name": "مراية",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "mirror",
+        "color": "#cfdae2",
+        "accent": "#b98a5e"
+       }
+      },
+      {
+       "id": "d4",
+       "name": "سجادة بنفسجي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#8c6a86",
+        "accent": "#75576f"
+       }
+      },
+      {
+       "id": "d5",
+       "name": "سجادة مستديرة ترابي",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#b5674f",
+        "accent": "#9a523e"
+       }
+      },
+      {
+       "id": "d6",
+       "name": "سجادة مستطيلة أخضر",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "rugRect",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "d7",
+       "name": "نبات كبير",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "plant",
+        "color": "#5f8a63",
+        "accent": "#b5744a"
+       }
+      },
+      {
+       "id": "d8",
+       "name": "لوحة أصفر",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "art",
+        "color": "#e0b45c",
+        "accent": "#8b6f4e"
+       }
+      }
+     ]
+    },
+    {
+     "key": "ceiling",
+     "label": "السقف",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سقف متشقق ومتسخ",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "سقف أخضر غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "سقف ترابي",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "سقف أبيض بعروق سودا",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f7f4ee",
+        "accent": "#3f4744"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "سقف أخضر فاتح",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#dbe5d6",
+        "accent": "#a9bda4"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "سقف أبيض",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f4ee",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "سقف بكورنيش",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#f3ece0",
+        "accent": "#b9a98f"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "سقف بعروق خشب",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f0e2cc",
+        "accent": "#8b5e3c"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "سقف مربعات",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#e6e6e2",
+        "accent": "#b9b9b2"
+       }
+      }
+     ]
+    },
+    {
+     "key": "p1",
+     "label": "الحوض",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p11",
+       "name": "حوض أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "vanity",
+        "color": "#f7f5f0",
+        "accent": "#d8d5ce",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p12",
+       "name": "حوض خشب غامق",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "vanity",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p13",
+       "name": "حوض أسود",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "vanity",
+        "color": "#3f4744",
+        "accent": "#6b7472",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p2",
+     "label": "البانيو",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p21",
+       "name": "بانيو أبيض",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "tub",
+        "color": "#f7f5f0",
+        "accent": "#dcd8d0",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p22",
+       "name": "بانيو كحلي",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "tub",
+        "color": "#4a5b73",
+        "accent": "#dbe3ea",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p23",
+       "name": "بانيو ترابي",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "tub",
+        "color": "#b5674f",
+        "accent": "#e8c9bd",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p3",
+     "label": "خزائن الحمام",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p31",
+       "name": "خزائن بيضا",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "counter",
+        "color": "#f7f5f0",
+        "accent": "#d8d5ce",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p32",
+       "name": "خزائن خشب غامق",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "counter",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p33",
+       "name": "خزائن زيتي",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "counter",
+        "color": "#4e6b58",
+        "accent": "#c7d3bf",
+        "variant": 2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "balcony",
+   "name": "البلكونة",
+   "hint": "غرفة الأسبوع. بتفتح كل أسبوع، وفيها هوا وشمس.",
+   "unlock": {
+    "type": "weekly",
+    "week": 1
+   },
+   "elements": [
+    {
+     "key": "window",
+     "label": "الشباك",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "شباك مكسور",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "شباك سحاب",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "sliding",
+        "color": "#8d9694",
+        "accent": "#d3e4ee"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "شباك طويل أخضر",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "tall",
+        "color": "#4e6b58",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "شباك صغير",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "small",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "شباك أبيض",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f3ec",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "شباك خشب",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "wood",
+        "color": "#b07b4a",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "شباك أربع ضلف",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "grid",
+        "color": "#f2efe8",
+        "accent": "#dbe9f0"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "شباك بقوس",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "arch",
+        "color": "#f4efe6",
+        "accent": "#d6e6ef"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "شباك أسود",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "dark",
+        "color": "#3f4744",
+        "accent": "#cfe0ea"
+       }
+      }
+     ]
+    },
+    {
+     "key": "wall",
+     "label": "الحيطة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "حيطة مقشّرة ومتسخة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "w1",
+       "name": "أبيض بلاط",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ffffff",
+        "accent": "#cfc7b8"
+       }
+      },
+      {
+       "id": "w2",
+       "name": "رمادي غامق",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "w3",
+       "name": "أصفر بخطوط",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#e6c67f",
+        "accent": "#d4ae5f"
+       }
+      },
+      {
+       "id": "w4",
+       "name": "بيج فاتح",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f6efe2",
+        "accent": "#e8dcc7"
+       }
+      },
+      {
+       "id": "w5",
+       "name": "أخضر بخطوط",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "stripes",
+        "color": "#cfe2c9",
+        "accent": "#a9c49f"
+       }
+      },
+      {
+       "id": "w6",
+       "name": "أزرق بنص أبيض",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "wainscot",
+        "color": "#a9c6d6",
+        "accent": "#f6f9fa"
+       }
+      },
+      {
+       "id": "w7",
+       "name": "وردي بنقط",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "dots",
+        "color": "#f2cfc6",
+        "accent": "#d9a79c"
+       }
+      },
+      {
+       "id": "w8",
+       "name": "ترابي بنص",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "half",
+        "color": "#f0dcc9",
+        "accent": "#c98a6f"
+       }
+      }
+     ]
+    },
+    {
+     "key": "floor",
+     "label": "الأرضية",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "أرضية مشققة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "f1",
+       "name": "تيرازو رمادي",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "terrazzo",
+        "color": "#cfd6d2",
+        "accent": "#8f9a94"
+       }
+      },
+      {
+       "id": "f2",
+       "name": "خشب مشطوف",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "chevron",
+        "color": "#c08a4a",
+        "accent": "#a4713a"
+       }
+      },
+      {
+       "id": "f3",
+       "name": "موكيت أخضر غامق",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "f4",
+       "name": "باركيه فاتح",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#d2ae82",
+        "accent": "#b8935f"
+       }
+      },
+      {
+       "id": "f5",
+       "name": "باركيه غامق",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "planks",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      },
+      {
+       "id": "f6",
+       "name": "بلاط أسود وأبيض",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "tiles",
+        "color": "#ece9e2",
+        "accent": "#3f4342"
+       }
+      },
+      {
+       "id": "f7",
+       "name": "موكيت أحمر",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "carpet",
+        "color": "#a5524a",
+        "accent": "#8c4038"
+       }
+      },
+      {
+       "id": "f8",
+       "name": "رخام أبيض",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "marble",
+        "color": "#f4f1ea",
+        "accent": "#cfc7b8"
+       }
+      }
+     ]
+    },
+    {
+     "key": "light",
+     "label": "الكهرباء والإضاءة",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سلك كهربا مقطوع",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "l1",
+       "name": "إضاءة سقف بيضا",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "panel",
+        "color": "#ffffff",
+        "accent": "#fbf6e4"
+       }
+      },
+      {
+       "id": "l2",
+       "name": "لمبة حمرا",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#a5524a",
+        "accent": "#ffe9c9"
+       }
+      },
+      {
+       "id": "l3",
+       "name": "نجفة فضي",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#b9c0c4",
+        "accent": "#f7f2dd"
+       }
+      },
+      {
+       "id": "l4",
+       "name": "لمبة نحاس",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "pendant",
+        "color": "#c9a86a",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l5",
+       "name": "نجفة سودا",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "chandelier",
+        "color": "#3f4744",
+        "accent": "#f7ecc2"
+       }
+      },
+      {
+       "id": "l6",
+       "name": "إضاءة حيطة بيضا",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "sconce",
+        "color": "#f2efe8",
+        "accent": "#fff6d8"
+       }
+      },
+      {
+       "id": "l7",
+       "name": "أباجورة أرضية زرقا",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "floorlamp",
+        "color": "#4e7a75",
+        "accent": "#f6ecc8"
+       }
+      },
+      {
+       "id": "l8",
+       "name": "فانوس نحاس أحمر",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "lantern",
+        "color": "#b5744a",
+        "accent": "#f8eec4"
+       }
+      }
+     ]
+    },
+    {
+     "key": "curtains",
+     "label": "الستاير",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "ستارة مقطوعة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "ستارة قصيرة أصفر",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "cafe",
+        "color": "#d8b46a",
+        "accent": "#b8944f"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "ستارة رمادي غامق",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#5f6a68",
+        "accent": "#4d5755"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "ستارة وردي",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#d9a8a2",
+        "accent": "#bf8b85"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "ستارة كريمي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "panels",
+        "color": "#e2d3bb",
+        "accent": "#cdbb9d"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "ستارة شيفون أبيض",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "sheer",
+        "color": "#fbf8f1",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "ستارة زيتي",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "roman",
+        "color": "#7e9478",
+        "accent": "#63775e"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "ستارة ترابي بقماشة",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "valance",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "ستارة كحلي",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "double",
+        "color": "#4a5b73",
+        "accent": "#37455a"
+       }
+      }
+     ]
+    },
+    {
+     "key": "decor",
+     "label": "الديكور",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش حاجة",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "d1",
+       "name": "سلة قش",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "basket",
+        "color": "#d8c49a",
+        "accent": "#bfa87a"
+       }
+      },
+      {
+       "id": "d2",
+       "name": "مراية",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "mirror",
+        "color": "#cfdae2",
+        "accent": "#b98a5e"
+       }
+      },
+      {
+       "id": "d3",
+       "name": "سجادة بنفسجي",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#8c6a86",
+        "accent": "#75576f"
+       }
+      },
+      {
+       "id": "d4",
+       "name": "سجادة مستديرة ترابي",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "rugRound",
+        "color": "#b5674f",
+        "accent": "#9a523e"
+       }
+      },
+      {
+       "id": "d5",
+       "name": "سجادة مستطيلة أخضر",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "rugRect",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      },
+      {
+       "id": "d6",
+       "name": "نبات كبير",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "plant",
+        "color": "#5f8a63",
+        "accent": "#b5744a"
+       }
+      },
+      {
+       "id": "d7",
+       "name": "لوحة أصفر",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "art",
+        "color": "#e0b45c",
+        "accent": "#8b6f4e"
+       }
+      },
+      {
+       "id": "d8",
+       "name": "رف خشب غامق",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "shelf",
+        "color": "#6b4a2f",
+        "accent": "#523827"
+       }
+      }
+     ]
+    },
+    {
+     "key": "ceiling",
+     "label": "السقف",
+     "kind": "basic",
+     "options": [
+      {
+       "id": "old",
+       "name": "سقف متشقق ومتسخ",
+       "currency": "money",
+       "price": 0,
+       "kind": "basic",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "c1",
+       "name": "سقف ترابي",
+       "currency": "stars",
+       "price": 30,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#c98a6f",
+        "accent": "#a86a52"
+       }
+      },
+      {
+       "id": "c2",
+       "name": "سقف أبيض بعروق سودا",
+       "currency": "stars",
+       "price": 45,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f7f4ee",
+        "accent": "#3f4744"
+       }
+      },
+      {
+       "id": "c3",
+       "name": "سقف أخضر فاتح",
+       "currency": "stars",
+       "price": 60,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#dbe5d6",
+        "accent": "#a9bda4"
+       }
+      },
+      {
+       "id": "c4",
+       "name": "سقف أبيض",
+       "currency": "stars",
+       "price": 75,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#f7f4ee",
+        "accent": "#e8e2d6"
+       }
+      },
+      {
+       "id": "c5",
+       "name": "سقف بكورنيش",
+       "currency": "stars",
+       "price": 90,
+       "kind": "basic",
+       "style": {
+        "type": "moulding",
+        "color": "#f3ece0",
+        "accent": "#b9a98f"
+       }
+      },
+      {
+       "id": "c6",
+       "name": "سقف بعروق خشب",
+       "currency": "stars",
+       "price": 105,
+       "kind": "basic",
+       "style": {
+        "type": "beams",
+        "color": "#f0e2cc",
+        "accent": "#8b5e3c"
+       }
+      },
+      {
+       "id": "c7",
+       "name": "سقف مربعات",
+       "currency": "stars",
+       "price": 120,
+       "kind": "basic",
+       "style": {
+        "type": "coffer",
+        "color": "#e6e6e2",
+        "accent": "#b9b9b2"
+       }
+      },
+      {
+       "id": "c8",
+       "name": "سقف أخضر غامق",
+       "currency": "stars",
+       "price": 135,
+       "kind": "basic",
+       "style": {
+        "type": "plain",
+        "color": "#3f6b6a",
+        "accent": "#345857"
+       }
+      }
+     ]
+    },
+    {
+     "key": "p1",
+     "label": "الكرسي",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p11",
+       "name": "كرسي خشب",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#c08a4a",
+        "accent": "#e6dcc9",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p12",
+       "name": "كرسي أبيض",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#f7f5f0",
+        "accent": "#d9d4c9",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p13",
+       "name": "كرسي أخضر غامق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "chair",
+        "color": "#4e6b58",
+        "accent": "#c7d3bf",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p2",
+     "label": "الأصيص",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p21",
+       "name": "أصيص فخار",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "planter",
+        "color": "#b5674f",
+        "accent": "#5f8a63",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p22",
+       "name": "أصيص أبيض",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "planter",
+        "color": "#f7f5f0",
+        "accent": "#7e9478",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p23",
+       "name": "أصيص أسود",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "planter",
+        "color": "#3f4744",
+        "accent": "#5f8a63",
+        "variant": 2
+       }
+      }
+     ]
+    },
+    {
+     "key": "p3",
+     "label": "الترابيزة",
+     "kind": "piece",
+     "options": [
+      {
+       "id": "old",
+       "name": "مفيش — لسه مكسّر",
+       "currency": "money",
+       "price": 0,
+       "kind": "piece",
+       "style": {
+        "type": "old"
+       }
+      },
+      {
+       "id": "p31",
+       "name": "طاولة خشب غامق",
+       "currency": "stars",
+       "price": 30,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#6b4a2f",
+        "accent": "#c9a97e",
+        "variant": 0
+       }
+      },
+      {
+       "id": "p32",
+       "name": "طاولة بيضا",
+       "currency": "stars",
+       "price": 50,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#f7f5f0",
+        "accent": "#d8d2c6",
+        "variant": 1
+       }
+      },
+      {
+       "id": "p33",
+       "name": "طاولة زجاج أزرق",
+       "currency": "stars",
+       "price": 70,
+       "kind": "piece",
+       "style": {
+        "type": "table",
+        "color": "#9fc2d6",
+        "accent": "#6f95a8",
+        "variant": 2
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
