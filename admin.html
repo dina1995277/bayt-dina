@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>إدارة طلبات السحب — البحث عن الكنز</title>
+<meta name="theme-color" content="#f7f3ec">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{--bg:#f7f3ec;--card:#fffdf9;--ink:#2f3b36;--ink-soft:#6f7b74;--green:#3c5a50;--green-soft:#e2ebe4;--line:#e8dfd2;--rose:#c98d8d}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Noto Kufi Arabic",Tahoma,system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.6;min-height:100dvh}
+.wrap{max-width:520px;margin:0 auto;padding:18px 16px calc(40px + env(safe-area-inset-bottom))}
+h1{font-size:24px;margin:10px 0 2px}
+.sub{color:var(--ink-soft);font-size:14px;margin:0 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
+label{display:block;font-size:14px;font-weight:700;margin:10px 0 4px}
+input{font:inherit;width:100%;padding:13px 14px;border-radius:14px;border:1.6px solid var(--line);background:#fff;color:var(--ink)}
+input:focus{outline:none;border-color:var(--green)}
+button{font:inherit;font-weight:700;cursor:pointer;border-radius:14px;border:none;padding:13px 16px;background:var(--green);color:#fff;width:100%;margin-top:12px}
+button.ghost{background:transparent;color:var(--green);border:1.6px solid var(--green)}
+button.sm{width:auto;padding:9px 14px;font-size:14px;margin:0;border-radius:12px}
+button:disabled{opacity:.5}
+.err{background:#f8e6e6;border:1px solid var(--rose);color:#8a4a4a;border-radius:14px;padding:10px 12px;font-size:14px;margin-top:10px}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.top h1{flex:1;margin:0}
+.sum{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+.pill b{color:var(--green)}
+.tabs{display:flex;gap:8px;margin:0 0 12px}
+.tabs button{flex:1;background:var(--card);color:var(--ink);border:1.6px solid var(--line);margin:0;font-size:15px;padding:10px}
+.tabs button.on{background:var(--green-soft);border-color:var(--green);color:var(--green)}
+.req{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px}
+.req.new{border-color:#e6cf9a;box-shadow:0 2px 10px rgba(180,140,60,.08)}
+.req .row1{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.req .amt{font-size:20px;font-weight:800;color:var(--green)}
+.req .who{font-size:16px;font-weight:700;margin-top:6px}
+.req .line{font-size:15px;color:var(--ink);margin-top:2px}
+.req .acc{font-family:ui-monospace,Menlo,Consolas,monospace;direction:ltr;text-align:right;background:#f4efe6;border-radius:10px;padding:8px 10px;margin-top:6px;font-size:15px;word-break:break-all}
+.req .meta{font-size:12px;color:var(--ink-soft);margin-top:6px}
+.req .acts{display:flex;gap:8px;margin-top:10px}
+.st{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.st.new{background:#fdf1d8;color:#8a6a20}
+.st.paid{background:var(--green-soft);color:var(--green)}
+.empty{text-align:center;color:var(--ink-soft);font-size:15px;padding:24px 8px}
+.fine{font-size:12px;color:var(--ink-soft)}
+.toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:#2f3b36;color:#fff;padding:12px 18px;border-radius:14px;font-size:15px;z-index:99;transition:opacity .4s,transform .4s}
+.toast.out{opacity:0;transform:translate(-50%,12px)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- تسجيل الدخول -->
+  <div id="login">
+    <h1>طلبات السحب</h1>
+    <p class="sub">صفحة الإدارة — لحكاية بيت.</p>
+    <div class="card">
+      <label for="em">الإيميل</label>
+      <input id="em" type="email" dir="ltr" autocomplete="username" placeholder="you@example.com">
+      <label for="pw">الباسورد</label>
+      <input id="pw" type="password" dir="ltr" autocomplete="current-password">
+      <div id="login-err"></div>
+      <button id="btn-login">دخول</button>
+      <p class="fine" style="margin-top:10px">ده الحساب اللي عملتيه في سوبابيز (Authentication → Users).</p>
+    </div>
+  </div>
+
+  <!-- أول مرة: بيانات المشروع -->
+  <div id="setup" hidden>
+    <h1>إعداد أول مرة</h1>
+    <p class="sub">لسه بيانات سوبابيز مش متظبطة في الموقع.</p>
+    <div class="card">
+      <label for="su">Project URL</label>
+      <input id="su" dir="ltr" placeholder="https://xxxx.supabase.co">
+      <label for="sa">anon public key</label>
+      <input id="sa" dir="ltr" placeholder="eyJhbGci...">
+      <div id="setup-err"></div>
+      <button id="btn-setup">حفظ</button>
+    </div>
+  </div>
+
+  <!-- اللوحة -->
+  <div id="panel" hidden>
+    <div class="top">
+      <h1>طلبات السحب</h1>
+      <button class="sm ghost" id="btn-refresh">تحديث</button>
+      <button class="sm ghost" id="btn-out">خروج</button>
+    </div>
+    <p class="sub" id="who"></p>
+    <div class="sum" id="sum"></div>
+    <div class="tabs">
+      <button data-t="new" class="on">جديدة</button>
+      <button data-t="paid">مدفوعة</button>
+      <button data-t="all">الكل</button>
+    </div>
+    <div id="list"></div>
+    <p class="fine" style="text-align:center;margin-top:14px">الصفحة بتحدّث لوحدها كل ٣٠ ثانية وهي مفتوحة.</p>
+  </div>
+
+</div>
+
+<script src="config.js"></script>
+<script>
+(function () {
+  'use strict';
+  var LS = 'bayt-admin';
+  var CFG = 'bayt-supa-cfg';
+  var METHOD = {
+    vodafone: 'فودافون كاش', etisalat: 'اتصالات كاش', orange: 'أورانج كاش',
+    wepay: 'WE Pay', instapay: 'انستاباي', bank: 'حساب بنكي'
+  };
+  var $ = function (id) { return document.getElementById(id); };
+  var tab = 'new', rows = [], sess = null, timer = null;
+
+  /* ---------- إعدادات المشروع ---------- */
+  function conf() {
+    var c = window.SUPA || {};
+    if (!c.url || !c.anon) {
+      try { var s = JSON.parse(localStorage.getItem(CFG) || 'null'); if (s && s.url && s.anon) c = s; } catch (e) { }
+    }
+    return { url: String(c.url || '').replace(/\/+$/, ''), anon: c.anon || '' };
+  }
+  function ready() { var c = conf(); return !!(c.url && c.anon); }
+
+  /* ---------- جلسة الدخول ---------- */
+  function loadSess() { try { sess = JSON.parse(localStorage.getItem(LS) || 'null'); } catch (e) { sess = null; } }
+  function saveSess(s) { sess = s; localStorage.setItem(LS, JSON.stringify(s)); }
+  function clearSess() { sess = null; localStorage.removeItem(LS); }
+
+  function login(email, pass) {
+    var c = conf();
+    return fetch(c.url + '/auth/v1/token?grant_type=password', {
+      method: 'POST',
+      headers: { 'apikey': c.anon, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ email: email, password: pass })
+    }).then(function (r) {
+      return r.json().then(function (j) {
+        if (!r.ok) throw new Error(j.error_description || j.msg || j.message || ('HTTP ' + r.status));
+        saveSess({
+          access: j.access_token, refresh: j.refresh_token,
+          exp: Date.now() + (j.expires_in || 3600) * 1000, email: email
+        });
+      });
+    });
+  }
+
+  function refresh() {
+    if (!sess || !sess.refresh) return Promise.reject(new Error('no session'));
+    var c = conf();
+    return fetch(c.url + '/auth/v1/token?grant_type=refresh_token', {
+      method: 'POST',
+      headers: { 'apikey': c.anon, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ refresh_token: sess.refresh })
+    }).then(function (r) {
+      return r.json().then(function (j) {
+        if (!r.ok) { clearSess(); throw new Error('session'); }
+        saveSess({ access: j.access_token, refresh: j.refresh_token, exp: Date.now() + (j.expires_in || 3600) * 1000, email: sess.email });
+      });
+    });
+  }
+
+  function api(path, opts) {
+    var c = conf();
+    opts = opts || {};
+    function go() {
+      var h = { 'apikey': c.anon, 'Authorization': 'Bearer ' + sess.access, 'Content-Type': 'application/json' };
+      if (opts.headers) for (var k in opts.headers) h[k] = opts.headers[k];
+      return fetch(c.url + '/rest/v1/' + path, {
+        method: opts.method || 'GET', headers: h, body: opts.body
+      }).then(function (r) {
+        if (r.status === 401) { return refresh().then(go); }
+        if (!r.ok) return r.text().then(function (t) { throw new Error('HTTP ' + r.status + ' ' + t.slice(0, 200)); });
+        return r.text().then(function (t) { return t ? JSON.parse(t) : null; });
+      });
+    }
+    if (!sess) return Promise.reject(new Error('no session'));
+    if (sess.exp && sess.exp < Date.now() + 60000) return refresh().then(go);
+    return go();
+  }
+
+  /* ---------- عرض ---------- */
+  function money(c) { return '$' + (c / 100).toFixed(2); }
+  function when(s) {
+    try {
+      return new Date(s).toLocaleString('ar-EG', { timeZone: 'Africa/Cairo', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+    } catch (e) { return String(s).slice(0, 16); }
+  }
+
+  function render() {
+    var list = $('list');
+    var shown = rows.filter(function (r) { return tab === 'all' || r.status === tab; });
+    var newCount = rows.filter(function (r) { return r.status === 'new'; }).length;
+    var newTotal = rows.filter(function (r) { return r.status === 'new'; }).reduce(function (a, r) { return a + r.amount_cents; }, 0);
+    var paidTotal = rows.filter(function (r) { return r.status === 'paid'; }).reduce(function (a, r) { return a + r.amount_cents; }, 0);
+    $('sum').innerHTML =
+      '<div class="pill">جديدة: <b>' + newCount + '</b></div>' +
+      '<div class="pill">مستحق: <b>' + money(newTotal) + '</b></div>' +
+      '<div class="pill">مدفوع: <b>' + money(paidTotal) + '</b></div>';
+
+    if (!shown.length) {
+      list.innerHTML = '<div class="empty">مفيش طلبات هنا.</div>';
+      return;
+    }
+    list.innerHTML = shown.map(function (r) {
+      var paid = r.status === 'paid';
+      return '<div class="req ' + (paid ? '' : 'new') + '">' +
+        '<div class="row1"><span class="amt">' + money(r.amount_cents) + '</span>' +
+        '<span class="st ' + (paid ? 'paid' : 'new') + '">' + (paid ? 'مدفوع' : 'جديد') + '</span></div>' +
+        '<div class="who">' + esc(r.player_name) + '</div>' +
+        '<div class="line">' + (METHOD[r.method] || r.method) + '</div>' +
+        '<div class="acc">' + esc(r.account) + '</div>' +
+        '<div class="meta">' + when(r.created_at) + (paid && r.paid_at ? ' · اتحوّل ' + when(r.paid_at) : '') +
+        (r.device_id ? ' · جهاز ' + esc(String(r.device_id).slice(0, 8)) : '') + '</div>' +
+        '<div class="acts">' +
+        '<button class="sm" data-copy="' + esc(r.account) + '">نسخ الحساب</button>' +
+        (paid ? '' : '<button class="sm ghost" data-pay="' + r.id + '">علّمت مدفوع</button>') +
+        '</div></div>';
+    }).join('');
+
+    list.querySelectorAll('[data-copy]').forEach(function (b) {
+      b.onclick = function () {
+        var t = b.getAttribute('data-copy');
+        if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { b.textContent = 'اتنسخ ✓'; });
+        else { b.textContent = t; }
+      };
+    });
+    list.querySelectorAll('[data-pay]').forEach(function (b) {
+      b.onclick = function () {
+        var id = b.getAttribute('data-pay');
+        var row = rows.filter(function (r) { return String(r.id) === String(id); })[0];
+        if (!row) return;
+        if (!confirm('حوّلتي ' + money(row.amount_cents) + ' لـ ' + row.player_name + '؟\nهيتعلّم الطلب مدفوع.')) return;
+        b.disabled = true; b.textContent = 'بنعلّم…';
+        api('withdrawals?id=eq.' + encodeURIComponent(id), {
+          method: 'PATCH',
+          headers: { 'Prefer': 'return=minimal' },
+          body: JSON.stringify({ status: 'paid', paid_at: new Date().toISOString() })
+        }).then(function () { toast('اتعلّم مدفوع ✓'); return load(); }).catch(function (e) {
+          b.disabled = false; b.textContent = 'علّمت مدفوع';
+          alert('ماعرفتش أعلّم الطلب مدفوع.\n' + e.message);
+        });
+      };
+    });
+  }
+
+  function toast(msg) {
+    var t = document.createElement('div');
+    t.className = 'toast'; t.textContent = msg;
+    document.body.appendChild(t);
+    setTimeout(function () { t.classList.add('out'); }, 1400);
+    setTimeout(function () { t.remove(); }, 2000);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  }
+
+  function load() {
+    var q = 'withdrawals?select=id,created_at,player_name,method,account,amount_cents,status,paid_at,device_id&order=created_at.desc&limit=300';
+    return api(q).then(function (data) {
+      rows = Array.isArray(data) ? data : [];
+      render();
+    }).catch(function (e) {
+      $('list').innerHTML = '<div class="empty">ماعرفناش نجيب الطلبات.<br><span class="fine">' + esc(e.message) + '</span></div>';
+    });
+  }
+
+  /* ---------- التنقل ---------- */
+  function showPanel() {
+    $('login').hidden = true; $('setup').hidden = true; $('panel').hidden = false;
+    $('who').textContent = (sess && sess.email) ? 'مسجّلة كـ ' + sess.email : '';
+    load();
+    clearInterval(timer);
+    timer = setInterval(function () { if (!document.hidden) load(); }, 30000);
+  }
+
+  function start() {
+    if (!ready()) { $('login').hidden = true; $('panel').hidden = true; $('setup').hidden = false; return; }
+    loadSess();
+    if (sess && sess.access) showPanel();
+    else { $('panel').hidden = true; $('setup').hidden = true; $('login').hidden = false; }
+  }
+
+  $('btn-login').onclick = function () {
+    var em = $('em').value.trim(), pw = $('pw').value;
+    if (!em || !pw) { $('login-err').innerHTML = '<div class="err">اكتبي الإيميل والباسورد.</div>'; return; }
+    $('btn-login').disabled = true; $('btn-login').textContent = 'بندخل…'; $('login-err').innerHTML = '';
+    login(em, pw).then(function () {
+      $('btn-login').disabled = false; $('btn-login').textContent = 'دخول';
+      $('pw').value = '';
+      showPanel();
+    }).catch(function (e) {
+      $('btn-login').disabled = false; $('btn-login').textContent = 'دخول';
+      $('login-err').innerHTML = '<div class="err">' + esc(/invalid|credentials/i.test(e.message) ? 'الإيميل أو الباسورد غلط.' : e.message) + '</div>';
+    });
+  };
+  $('pw').addEventListener('keydown', function (e) { if (e.key === 'Enter') $('btn-login').click(); });
+
+  $('btn-setup').onclick = function () {
+    var u = $('su').value.trim(), a = $('sa').value.trim();
+    if (!/^https?:\/\//.test(u) || a.length < 30) { $('setup-err').innerHTML = '<div class="err">اتأكدي من القيمتين.</div>'; return; }
+    localStorage.setItem(CFG, JSON.stringify({ url: u, anon: a }));
+    location.reload();
+  };
+
+  $('btn-refresh').onclick = load;
+  $('btn-out').onclick = function () { clearSess(); clearInterval(timer); location.reload(); };
+  document.querySelectorAll('.tabs button').forEach(function (b) {
+    b.onclick = function () {
+      tab = b.dataset.t;
+      document.querySelectorAll('.tabs button').forEach(function (x) { x.classList.toggle('on', x === b); });
+      render();
+    };
+  });
+
+  start();
+})();
+</script>
+</body>
+</html>
